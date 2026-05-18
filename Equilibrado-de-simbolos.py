@@ -7,7 +7,6 @@ def simulador_paso_a_paso(cadena):
     print("Presiona enter para avanzar al siguiente carácter")
 
     for i, caracter in enumerate(cadena):
-        input("Próximo carácter: " + caracter + " presiona enter")
         
         # 1. Si es de apertura: se mete en la pila
         if caracter in pares.values():
@@ -41,4 +40,4 @@ def simulador_paso_a_paso(cadena):
         print("ERROR: La pila NO quedó vacía. Símbolos pendientes: " + str(pila))
 
 
-simulador_paso_a_paso("{}[()]")
+simulador_paso_a_paso("{[()]}")
