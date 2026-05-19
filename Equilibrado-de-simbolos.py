@@ -1,6 +1,5 @@
 def simulador_paso_a_paso(cadena):
     pila = []
-    # Diccionario corregido: llave es cierre, valor es apertura
     pares = {')': '(', ']': '[', '}': '{'}
     
     print("Iniciando evaluación de: " + cadena)
